@@ -60,7 +60,7 @@
     "@eslint/eslintrc": "^3",
     "@graphql-codegen/cli": "^6.0.0",
     "@parcel/watcher": "^2.5.1",
-    "@tailwindcss/postcss": "^4.1.13",
+    "@tailwindcss/postcss": "^4.3.5",
     "@types/node": "^24",
     "@types/react": "^19",
     "@types/react-dom": "^19",
